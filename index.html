@@ -1,0 +1,47 @@
+<!-- en html-fil om brasiliens landslag -->
+<!DOCTYPE html>
+<html lang="sv"> <!--anger sidans språk -->
+<head>
+<meta charset="UTF-8"> <!--teckenkodning för å, ä, ö och specialtecken -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--för att sidan ska fungera på mobilen -->
+<title>Brasiliens landslag i fotboll – Seleção</title> <!--sidans titel -->
+<meta name="description" content="Läs om Brasiliens fotbollslandslag: 5 VM-guld, legender som Pelé och Ronaldo, historia och fakta.">
+<link rel="stylesheet" href="styles.css"> <!--länkar till styles css filen -->
+<link rel="icon" href="flagga.png" type="image/png"> <!--gör så att sidans ikon blir brasiliens flagga -->
+</head>
+<body>
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<header> <!--header är delen av sidan som innehåller rubriker och naviering -->
+<h1 class="huvud-rubrik">Brasiliens Landslag</h1> <!--huvudrubrik på sidan -->
+<p class="under-rubrik" lang="pt">Seleção</p> <!--underrubrik på sidan, en p så att det bara finns rubriker där de behövs -->
+<nav aria-label="Huvudmeny">
+    <a href="index.html" aria-current="page">Hem</a>
+    <a href="Historia.html">Historia</a>
+    <a href="Legender.html">Legender</a>
+    <a href="Fakta.html">Fakta</a>
+</nav>
+</header> <!--header tar slut här-->
+
+<main class="innehall" id="innehall"> <!--main innehåller allt innehåll på sidan -->
+
+<img src="national-team.jpg" width="900" height="506" alt="Brasiliens landslag i gula tröjor på en lagbild" class="lag-img"> <!--bild på brasiliens landslag -->
+
+<p class="text">Brasilien är det bästa landslaget i fotbollens historia med 5 VM-guld. Laget spelar i gula tröjor och blå shorts och är kända för sitt tekniska och roliga spel som kallas "jogo bonito", det vackra spelet.</p>
+
+<p class="text">På den här sidan kan du läsa om lagets historia, de största legenderna och lite fakta.</p>
+
+<div class="fakta-ruta"> <!--en ruta runt faktadelen -->
+<h2 class="rubrik3">Visste du att...</h2>
+<p id="fakta-text" aria-live="polite">Tryck på knappen för att få veta något om Brasilien!</p> <!--texten byts ut av script.js -->
+<button type="button" id="faktaBtn">Nytt faktum</button> <!--knappen som script.js lyssnar på -->
+</div>
+
+</main>
+
+<footer>
+<p>Alaa Jabr 2026 - alaajabr1971@gmail.com</p>
+</footer>
+
+<script src="script.js"></script> <!--länkar till javascript filen -->
+</body>
+</html>

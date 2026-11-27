@@ -1,0 +1,56 @@
+<!-- en html-fil om brasiliens historia -->
+<!DOCTYPE html>
+<html lang="sv"> <!--anger sidans språk -->
+<head>
+<meta charset="UTF-8"> <!--teckenkodning för å, ä, ö och specialtecken -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--för att sidan ska fungera på mobilen -->
+<title>Historia – Brasiliens landslag</title> <!--sidans titel -->
+<meta name="description" content="Brasiliens fotbollshistoria: de fem VM-guldena och de svåraste förlusterna.">
+<link rel="stylesheet" href="styles.css"> <!--länkar till styles css filen -->
+<link rel="icon" href="flagga.png" type="image/png"> <!--sidans ikon -->
+</head>
+<body>
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<header> <!--header med rubrik och meny, samma på alla sidor -->
+<h1 class="huvud-rubrik">Historia</h1>
+<nav aria-label="Huvudmeny">
+    <a href="index.html">Hem</a>
+    <a href="Historia.html" aria-current="page">Historia</a>
+    <a href="Legender.html">Legender</a>
+    <a href="Fakta.html">Fakta</a>
+</nav>
+</header>
+
+<main class="innehall" id="innehall"> <!--main innehåller allt innehåll på sidan -->
+
+<img src="maracana-luften.jpg" width="400" height="294" alt="Arenan Maracanã sedd från luften, med planen och de blå och gula läktarna" class="hoger-img"> <!--bild på maracanã från luften, ligger till höger med float -->
+
+<p class="text">Brasilien är det enda landet som har vunnit VM fem gånger. Det är därför laget har fem stjärnor ovanför emblemet på tröjan. Brasilien är också det enda landet som har varit med i alla VM sedan det första 1930.</p>
+
+<h2 class="rubrik2">VM-guld</h2>
+<ul class="lista"> <!--en lista med alla VM-guld -->
+    <li><strong>1958 Sverige</strong> - Brasilien slog Sverige med 5-2 i finalen. Pelé var bara 17 år och gjorde två mål.</li>
+    <li><strong>1962 Chile</strong> - Pelé blev skadad men Garrincha tog över och Brasilien vann igen.</li>
+    <li><strong>1970 Mexiko</strong> - Många säger att det är det bästa laget någonsin. De vann finalen mot Italien med 4-1.</li>
+    <li><strong>1994 USA</strong> - Finalen mot Italien avgjordes på straffar.</li>
+    <li><strong>2002 Sydkorea och Japan</strong> - Ronaldo gjorde båda målen när Brasilien slog Tyskland med 2-0.</li>
+</ul>
+
+<img src="maracana-inne.jpg" width="800" height="533" alt="Maracanã och den runda arenan Maracanãzinho sedda uppifrån" class="arena-img"> <!--bild på maracanã uppifrån -->
+
+<h2 class="rubrik2">Förlusterna</h2>
+<button type="button" id="forlustBtn" aria-expanded="false" aria-controls="forlust-ruta">Visa förlusterna</button> <!--knappen som script.js lyssnar på -->
+<div class="forlust-ruta" id="forlust-ruta" hidden> <!--den här rutan är dold från början -->
+    <p><strong>1950:</strong> VM spelades i Brasilien men de förlorade den avgörande matchen mot Uruguay med 1-2 på Maracanã. Det kallas <span lang="es">&quot;Maracanazo&quot;</span>.</p>
+    <p><strong>2014:</strong> VM spelades i Brasilien igen och de förlorade semifinalen mot Tyskland med 1-7.</p>
+</div>
+
+</main>
+
+<footer>
+<p>Skolprojekt om Brasiliens fotbollslandslag</p>
+</footer>
+
+<script src="script.js"></script> <!--länkar till javascript filen -->
+</body>
+</html>
